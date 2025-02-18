@@ -1,20 +1,27 @@
 # 1. Weekly Meetings
 
 ### i. Weekly 1: 2024-01-30  
-Esteban, Mariana, Carlos: Conformamos el grupo con el que desarrollarmos el proyecto.
-### ii. Weekly 2: 2024-02-07:
-Esteban, Mariana, Carlos: Se definio la base de la idea y se empezo con la lluvia de ideas acerca del nombre del proyecto.
-Esteban, Mariana: Realizamos el vision y vision Board 
-### iii. Weekly 3: 2024-02-12:
-Carlos: Primer boceto del domain Model.
-Esteban: Supervise y di sugerencias de correción vision board.
-Mariana: creación repositorio en github.
-### iv. Weekly 4: 2024-02-22
-Esteban: Comenze a realizar la entrega 1, realize varios requisitos funcionales, desarrollo de la wiki ( Introducción, scope, Requirements).
-### v. Weekly 5: 2024-02-27 
-Esteban: Primera vista de la web, desarrollada en django.
-Esteban: Push a la rama main de la primera vista dentro del repositorio.
-Esteban, Mariana, Carlos: Se grabo el video correspondiente a la entrega 1, se puso el link dentro del deliverable 1 en la wiki.
+**Esteban, Mariana, Carlos:** We formed the group that will develop the project.  
+
+### ii. Weekly 2: 2024-02-07:  
+**Esteban, Mariana, Carlos:** The foundation of the idea was defined, and we started brainstorming the project's name.  
+**Esteban, Mariana:** We created the vision and the vision board.  
+
+### iii. Weekly 3: 2024-02-12:  
+**Carlos:** First draft of the domain model.  
+**Esteban:** Supervised and provided correction suggestions for the vision board.  
+**Mariana:** Created the GitHub repository.  
+**Mariana:** Wrote the requirements and added them to the requirements template.  
+
+### iv. Weekly 4: 2024-02-22  
+**Esteban:** Started working on Deliverable 1, wrote several functional requirements, and developed the wiki (Introduction, Scope, Requirements).  
+
+### v. Weekly 5: 2024-02-27  
+**Esteban:** First web view developed in Django.  
+**Esteban:** Pushed the first web view to the main branch in the repository.  
+**Mariana:** Finished organizing the Wiki for all deliverables and added the missing information.  
+**Esteban, Mariana, Carlos:** Recorded the video for Deliverable 1 and added the link to it in the wiki under Deliverable 1.
+
 ### vi. Weekly 6: 2024-03-05  
 ### vii. Weekly 7: 2024-03-11  
 ### viii. Weekly 8: 2024-03-19  
