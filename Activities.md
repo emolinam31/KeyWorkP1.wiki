@@ -30,6 +30,23 @@ Our initial objective is to provide a free solution that allows individuals to e
 
 
 ## 3. Information Gathering
+-Zety
+
+* An online platform that allows users to create and edit professional resumes and cover letters.
+* Offers pre-designed templates and AI-driven writing suggestions to optimize job applications.
+* Focuses on resume creation but lacks integration with AI-based candidate analysis or physical document scanning.
+
+-Resume.io
+
+* A resume and cover letter builder designed to help job seekers craft high-quality, ATS-friendly documents.
+* Provides real-time content suggestions and allows users to track resume performance.
+* Primarily focused on digital resume creation, without OCR-based physical document processing or automated recruitment tools.
+
+-Jobscan
+
+* Uses AI to compare resumes against job descriptions and improve their chances of passing ATS filters.
+* Provides keyword optimization and scoring based on job market trends.
+* Does not support document scanning or multimedia-based candidate profiling.
 
 ## 4. Project References 
 
