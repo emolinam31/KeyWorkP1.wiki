@@ -13,14 +13,20 @@
 **Mariana:** Created the GitHub repository.  
 **Mariana:** Wrote the requirements and added them to the requirements template.  
 
-### iv. Weekly 4: 2024-02-22  
-**Esteban:** Started working on Deliverable 1, wrote several functional requirements, and developed the wiki (Introduction, Scope, Requirements).  
+### iv. Weekly 4: 2024-02-22 
+**Esteban:** Started working on Deliverable 1, wrote several functional requirements, and developed the wiki (Introduction, Scope, Requirements).
+
+**Carlos:** Did elevator pitch.
 
 ### v. Weekly 5: 2024-02-27  
 **Esteban:** First web view developed in Django.  
 **Esteban:** Pushed the first web view to the main branch in the repository.  
 **Mariana:** Finished organizing the Wiki for all deliverables and added the missing information.  
 **Esteban, Mariana, Carlos:** Recorded the video for Deliverable 1 and added the link to it in the wiki under Deliverable 1.
+
+**Carlos:** Did high Level Diagram.
+
+**Carlos:** Did the Information Gathering.
 
 ### vi. Weekly 6: 2024-03-05  
 ### vii. Weekly 7: 2024-03-11  
