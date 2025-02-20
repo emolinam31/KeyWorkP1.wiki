@@ -120,6 +120,18 @@ FR19: The system shall implement user authentication and authorization to protec
 
 FR20: Employers shall have controlled access to candidate profiles.
 
+FR21: Employers shall be able to post job vacancies with descriptions and requirements.
+
+FR22: Candidates shall be able to apply for job vacancies directly through the platform.
+
+FR23: The system shall notify employers when a candidate applies for a job vacancy.
+
+FR24: Candidates shall be able to track the status of their applications.
+
+FR25: Employers shall be able to manage (edit, update, or delete) their posted job vacancies.
+
+
+
 ## 6. Domain Model
 ![image](https://github.com/user-attachments/assets/a89223b5-d646-481b-9fb6-9b148ae39d98)
 
