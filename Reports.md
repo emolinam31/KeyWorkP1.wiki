@@ -1,43 +1,448 @@
+Our Weekly Meetings are based on this three questions.
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+
 # 1. Weekly Meetings
 
 ### i. Weekly 1: 2024-01-30  
 **Esteban, Mariana, Carlos:** We formed the group that will develop the project.  
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Mariana</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
 
 ### ii. Weekly 2: 2024-02-07:  
+
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
 **Esteban, Mariana, Carlos:** The foundation of the idea was defined, and we started brainstorming the project's name.  
 **Esteban, Mariana:** We created the vision and the vision board.  
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
+**Esteban, Mariana, Carlos:** The foundation of the idea was defined, and we started brainstorming the project's name.  
+**Esteban, Mariana:** We created the vision and the vision board.  
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Mariana</summary>
+
+1. What did you do last week?
+**Esteban, Mariana, Carlos:** The foundation of the idea was defined, and we started brainstorming the project's name.  
+**Esteban, Mariana:** We created the vision and the vision board.  
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+
 
 ### iii. Weekly 3: 2024-02-12:  
-**Carlos:** First draft of the domain model.  
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
 **Esteban:** Supervised and provided correction suggestions for the vision board.  
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+**Carlos:** First draft of the domain model.  
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Mariana</summary>
+
+1. What did you do last week?
 **Mariana:** Created the GitHub repository.  
-**Mariana:** Wrote the requirements and added them to the requirements template.  
+**Mariana:** Wrote the requirements and added them to the requirements template.
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
 
 ### iv. Weekly 4: 2024-02-22 
-**Esteban:** Started working on Deliverable 1, wrote several functional requirements, and developed the wiki (Introduction, Scope, Requirements).
 
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
+*Esteban:** Started working on Deliverable 1, wrote several functional requirements, and developed the wiki (Introduction, Scope, Requirements).
+2. What will you do this week?
+
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
 **Carlos:** Did elevator pitch.
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Marianaa</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+
+
+
+
 
 ### v. Weekly 5: 2024-02-27  
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
+
 **Esteban:** First web view developed in Django.  
 **Esteban:** Pushed the first web view to the main branch in the repository.  
-**Mariana:** Finished organizing the Wiki for all deliverables and added the missing information.  
-**Esteban, Mariana, Carlos:** Recorded the video for Deliverable 1 and added the link to it in the wiki under Deliverable 1.
+**Esteban:** Recorded the video for Deliverable 1 and added the link to it in the wiki under Deliverable 1.
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
 
 **Carlos:** Did high Level Diagram.
 
 **Carlos:** Did the Information Gathering.
 
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Marianaa</summary>
+
+1. What did you do last week?
+**Mariana:** Finished organizing the Wiki for all deliverables and added the missing information.  
+
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+
+
+
 ### vi. Weekly 6: 2024-03-05  
+
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
+- The last week we finish the last details to upload the first deliverable
+2. What will you do this week?
+- This week im going to start developing the first 2 FR of the sprint 1
+3. Is there an obstacle?
+- At the moment there is no problem with the develop of the functional requirement and the deliverable 2
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Marianaa</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+
 ### vii. Weekly 7: 2024-03-11  
+
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Marianaa</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+
 ### viii. Weekly 8: 2024-03-19  
+
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Marianaa</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+
 ### ix. Weekly 9: 2024-04-04  
+
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Mariana</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+
 ### x. Weekly 10: 2024-04-11  
+
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Marianaa</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+
 ### xi. Weekly 11: 2024-04-16  
+
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Marianaa</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+
 ### xii. Weekly 12: 2024-04-23  
+
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Marianaa</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+
 ### xiii. Weekly 13: 2024-05-02  
+
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Marianaa</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+
 ### xiv. Weekly 14: 2024-05-07  
+
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Marianaa</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+
 ### xv. Weekly 15: 2024-05-14  
+
+<details>
+<summary>Esteban</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Carlos</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+<details>
+<summary>Marianaa</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Is there an obstacle?
+
+</details>
+
 
 #  2. Retrospective  
 
