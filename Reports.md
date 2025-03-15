@@ -187,16 +187,23 @@ Our Weekly Meetings are based on this three questions.
 <summary>Carlos</summary>
 
 1. What did you do last week?
+I worked in the FR for delivery 2
 2. What will you do this week?
+I will continue with the FR for delivery 2 
 3. Is there an obstacle?
+No, we worked well in all FR 
 
 </details>
 <details>
 <summary>Marianaa</summary>
 
 1. What did you do last week?
+We finished the FR for delivery 2
+We finished the mockups for the project
 2. What will you do this week?
+I will start with the next FR
 3. Is there an obstacle?
+I could not use the branch dev from GitHub Desktop
 
 </details>
 
