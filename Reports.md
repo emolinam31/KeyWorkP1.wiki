@@ -158,14 +158,16 @@ Our Weekly Meetings are based on this three questions.
 
 </details>
 <details>
-<summary>Marianaa</summary>
+<summary>Mariana</summary>
 
 1. What did you do last week?
 **Mariana:** Finished organizing the Wiki for all deliverables and added the missing information.  
 
 2. What will you do this week?
-3. Is there an obstacle?
+I will start working on the next FR for delivery two, and I will think possible web designs.
 
+3. Is there an obstacle?
+No, we missed information for the wiki but we worked well.
 </details>
 
 
@@ -198,10 +200,9 @@ No, we worked well in all FR
 <summary>Marianaa</summary>
 
 1. What did you do last week?
-We finished the FR for delivery 2
-We finished the mockups for the project
+
 2. What will you do this week?
-I will start with the next FR
+
 3. Is there an obstacle?
 I could not use the branch dev from GitHub Desktop
 
@@ -229,8 +230,12 @@ I could not use the branch dev from GitHub Desktop
 <summary>Marianaa</summary>
 
 1. What did you do last week?
+I continued the FR for delivery 2
+We finished the mockups for the project
 2. What will you do this week?
+I will start with the next FR
 3. Is there an obstacle?
+I could not use the branch dev from GitHub Desktop
 
 </details>
 
@@ -240,8 +245,11 @@ I could not use the branch dev from GitHub Desktop
 <summary>Esteban</summary>
 
 1. What did you do last week?
+I finished my FR for delivery 2
 2. What will you do this week?
+Modify the home page to have the same design of the mockup
 3. Is there an obstacle?
+the same of the last two weeks, I cannot open brand dev from github Desktop
 
 </details>
 <details>
