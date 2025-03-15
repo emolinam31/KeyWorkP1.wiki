@@ -189,20 +189,20 @@ No, we missed information for the wiki but we worked well.
 <summary>Carlos</summary>
 
 1. What did you do last week?
-I worked in the FR for delivery 2
+
 2. What will you do this week?
-I will continue with the FR for delivery 2 
+
 3. Is there an obstacle?
-No, we worked well in all FR 
+
 
 </details>
 <details>
 <summary>Marianaa</summary>
 
 1. What did you do last week?
-
+I worked in the FR for delivery 2
 2. What will you do this week?
-
+I will continue with the FR for delivery 2 
 3. Is there an obstacle?
 I could not use the branch dev from GitHub Desktop
 
@@ -245,11 +245,11 @@ I could not use the branch dev from GitHub Desktop
 <summary>Esteban</summary>
 
 1. What did you do last week?
-I finished my FR for delivery 2
+
 2. What will you do this week?
-Modify the home page to have the same design of the mockup
+
 3. Is there an obstacle?
-the same of the last two weeks, I cannot open brand dev from github Desktop
+
 
 </details>
 <details>
@@ -264,8 +264,11 @@ the same of the last two weeks, I cannot open brand dev from github Desktop
 <summary>Marianaa</summary>
 
 1. What did you do last week?
+I finished my FR for delivery 2
 2. What will you do this week?
+Modify the home page to have the same design of the mockup
 3. Is there an obstacle?
+the same of the last two weeks, I cannot open brand dev from github Desktop
 
 </details>
 
