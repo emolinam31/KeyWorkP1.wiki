@@ -189,11 +189,11 @@ No, we missed information for the wiki but we worked well.
 <summary>Carlos</summary>
 
 1. What did you do last week?
-
+- We finished some last details and uploaded the first deliverable.
 2. What will you do this week?
-
+- will work on a FR for an upcoming sprint.
 3. Is there an obstacle?
-
+- I haven't had any problems yet.
 
 </details>
 <details>
@@ -222,8 +222,12 @@ I could not use the branch dev from GitHub Desktop
 <summary>Carlos</summary>
 
 1. What did you do last week?
+- I tried doing a preview when uploading a pdf.
 2. What will you do this week?
+- I will work on the Development Diagram and the Component Diagram.
+- I will work on text recognition when you upload a PDF.
 3. Is there an obstacle?
+- I haven't been able to make the PDF preview work yet, but text recognition is already working.
 
 </details>
 <details>
