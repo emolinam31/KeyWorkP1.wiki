@@ -214,11 +214,11 @@ I could not use the branch dev from GitHub Desktop
 <summary>Esteban</summary>
 
 1. What did you do last week?
-I finished my 2 functional requirements which provide an allow the upload options.
+- I finished my 2 functional requirements which provide an allow the upload options.
 2. What will you do this week?
-im going to work on the database model for the deliverable 2
+- im going to work on the database model for the deliverable 2
 3. Is there an obstacle?
-we start considering to reduce the number of apps in our project.
+- we start considering to reduce the number of apps in our project.
 
 </details>
 <details>
