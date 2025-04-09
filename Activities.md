@@ -148,3 +148,9 @@ KeyWork is the evolution of recruitment, where technology connects talent and op
 ![logos drawio](https://github.com/user-attachments/assets/5833e009-3247-4eef-81ef-9636d6192002)
 
 ## 9. UI Kit Activity
+
+## 10. Logo
+![Logo](https://github.com/user-attachments/assets/f978c284-da96-4753-8970-1fe905059c00)
+
+
+## 11. Font Type
