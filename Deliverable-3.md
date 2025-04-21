@@ -10,6 +10,8 @@
 ## 1.3. Data Model
 
 # 2. Corporate Image
+# Logo
+![WhatsApp Image 2025-04-09 at 9 35 56 AM](https://github.com/user-attachments/assets/c3a14ec3-435c-45ba-b199-42d4caaa88dc)
 
 
 
