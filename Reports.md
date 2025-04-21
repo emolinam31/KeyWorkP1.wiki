@@ -263,9 +263,11 @@ I could not use the branch dev from GitHub Desktop
 <summary>Carlos</summary>
 
 1. What did you do last week?
+I worked on the development diagram and the component diagram.
 2. What will you do this week?
+I will fix all the problems with the PDF upload preview.
 3. Is there an obstacle?
-
+There’s no obstacle because I found the reason for the problems.
 </details>
 <details>
 <summary>Marianaa</summary>
