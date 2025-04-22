@@ -330,8 +330,13 @@ the same of the last two weeks, I cannot open brand dev from github Desktop
 <summary>Marianaa</summary>
 
 1. What did you do last week?
+I developed the last details for the OCR.
+
 2. What will you do this week?
+This week, we will focus on designing both the logo and the physical appearance of our project. This includes selecting the color palette, typography, and visual elements that best represent our concept. We aim to create a cohesive and appealing identity that aligns with the purpose and goals of the project.
+
 3. Is there an obstacle?
+At the moment, we do not foresee any obstacles. The team is aligned, and we have the necessary tools and resources to carry out the tasks planned for this week.
 
 </details>
 
@@ -341,6 +346,7 @@ the same of the last two weeks, I cannot open brand dev from github Desktop
 <summary>Esteban</summary>
 
 1. What did you do last week?
+Holy Week
 2. What will you do this week?
 3. Is there an obstacle?
 
@@ -357,8 +363,13 @@ the same of the last two weeks, I cannot open brand dev from github Desktop
 <summary>Marianaa</summary>
 
 1. What did you do last week?
+Last week, I reviewed and analyzed several details of the diagrams we had previously created. My focus was on identifying inconsistencies and areas for improvement to ensure they align with the overall system requirements and project objectives.
+
 2. What will you do this week?
+This week, I will work on correcting and updating the deployment diagram, the components diagram, and the data model diagram. These modifications are aimed at refining the system architecture and preparing all diagrams for the upcoming sprint. My goal is to ensure that each diagram accurately represents the system’s functionality and structure.
+
 3. Is there an obstacle?
+At the moment, we do not foresee any obstacles. The team is aligned, and we have the necessary tools and resources to carry out the tasks planned for this week.
 
 </details>
 
