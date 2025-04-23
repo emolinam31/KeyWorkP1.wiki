@@ -252,13 +252,10 @@ I could not use the branch dev from GitHub Desktop
 <summary>Esteban</summary>
 
 1. What did you do last week?
-I set some of the FR we are going tho develop for MVP
 
 2. What will you do this week?
-Im going to start the final FR for the jobseeker interface
 
 3. Is there an obstacle?
-No one
 
 
 </details>
@@ -298,8 +295,11 @@ the same of the last two weeks, I cannot open brand dev from github Desktop
 <summary>Carlos</summary>
 
 1. What did you do last week?
+I made the preview for the pdf files
 2. What will you do this week?
+i made the text detection for the pdf files
 3. Is there an obstacle?
+no, i haven´t found any problem yet
 
 </details>
 <details>
