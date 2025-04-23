@@ -6,10 +6,11 @@
 ## 1.2. Component Diagram
 ![image](https://github.com/user-attachments/assets/b042ee7e-1aae-404d-9848-50fdffdbba33)
 ## 1.3. Data Model
-![image](https://github.com/user-attachments/assets/51d899f4-5e16-43f7-9c2a-f534abbfb5aa)
+![image](https://github.com/user-attachments/assets/c15e1145-04e4-4d03-9b27-2683b7f2d425)
 # 2. Corporate Image
 # Logo
 ![WhatsApp Image 2025-04-09 at 9 35 56 AM](https://github.com/user-attachments/assets/c3a14ec3-435c-45ba-b199-42d4caaa88dc)
+
 
 
 # 4. Video
