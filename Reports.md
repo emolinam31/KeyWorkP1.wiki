@@ -252,10 +252,13 @@ I could not use the branch dev from GitHub Desktop
 <summary>Esteban</summary>
 
 1. What did you do last week?
+I set some of the FR we are going tho develop for MVP
 
 2. What will you do this week?
+Im going to start the final FR for the jobseeker interface
 
 3. Is there an obstacle?
+No one
 
 
 </details>
