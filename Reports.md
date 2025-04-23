@@ -325,9 +325,11 @@ no, i haven´t found any problem yet
 <summary>Carlos</summary>
 
 1. What did you do last week?
+i made the text detection for the pdf file.
 2. What will you do this week?
+We will focus in logo and our brand.
 3. Is there an obstacle?
-
+i tried converting out logo from an image to a vectors but i couldn´t make it work
 </details>
 <details>
 <summary>Marianaa</summary>
@@ -358,9 +360,11 @@ Holy Week
 <summary>Carlos</summary>
 
 1. What did you do last week?
+we made the logo for our brand, choose an typography, color palette and other things.
 2. What will you do this week?
+rest with my family because of holy week.
 3. Is there an obstacle?
-
+there is no obstacle for this week.
 </details>
 <details>
 <summary>Marianaa</summary>
