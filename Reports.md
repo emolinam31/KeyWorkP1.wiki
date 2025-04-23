@@ -493,5 +493,11 @@ At the moment, we do not foresee any obstacles. The team is aligned, and we have
 
 ### i. Retrospective 1  
 ### ii. Retrospective 2  
-### iii. Retrospective 3  
+### iii. Retrospective 3 
+# What should we continue to do (best practices)? 
+We should keep our good communication and our team work.
+# What should we start doing (process improvements)?
+We should start working hard on the project since day one.
+# What should we stop doing (process problems and bottlenecks)?
+we should stop leaving the hardest parts of the project for the last week.
 ### iv. Retrospective 4  
