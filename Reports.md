@@ -467,8 +467,11 @@ At the moment, we do not foresee any obstacles. The team is aligned, and we have
 <summary>Esteban</summary>
 
 1. What did you do last week?
+I finishd the deliverable 4 for the wiki and also implement the final FRs
 2. What will you do this week?
+Im going to present the technical details.
 3. Is there an obstacle?
+there was any obstacle
 
 </details>
 <details>
@@ -500,4 +503,11 @@ We should keep our good communication and our team work.
 We should start working hard on the project since day one.
 # What should we stop doing (process problems and bottlenecks)?
 we should stop leaving the hardest parts of the project for the last week.
-### iv. Retrospective 4  
+### iv. Retrospective 4 
+# What should we continue to do (best practices)?
+We should continue with our modular architecture approach, separating concerns into distinct components (UserManagement, JobSeekerPortal, EmployerPortal, CollectionPoint). This has made our codebase more maintainable and easier to extend.
+# What should we start doing (process improvements)?
+We should start implementing automated testing for critical components like CV text extraction and the candidate matching algorithm. Also, we need to refactor the OCR processing to work asynchronously to avoid blocking the user interface during long operations.
+# What should we stop doing (process problems and bottlenecks)?
+We should stop embedding API credentials directly in the code and instead implement proper environment configuration. Also, we need to stop relying on synchronous processing for resource-intensive operations like OCR and PDF text extraction which creates user experience bottlenecks.
+
