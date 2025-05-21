@@ -12,7 +12,7 @@
 <img width="576" alt="DataModelD3" src="https://github.com/user-attachments/assets/3ab648d7-0f6d-43db-9fba-991e52268de0" />
 
 # 3. Usability Analysis
-![image](https://github.com/user-attachments/assets/ed79f8fc-0886-4445-98e5-3f1c1e2a4111)
+![image](https://github.com/user-attachments/assets/0f31795c-0c4e-47e2-b818-d8401c977318)
 
 # Video
 https://eafit-my.sharepoint.com/:v:/g/personal/mmunozm9_eafit_edu_co/EQOLAFRsgRBIr3eDMLvVBUwBELwph-pyvlEyHrYWPDfoqQ?e=qKzL6v
